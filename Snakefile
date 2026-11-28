@@ -154,7 +154,7 @@ rule kmer_est_abund:
     shell: """
         ../2026-pancoding-core/scripts/isect-estimate-species-abundances.py \
             {input} --output-kmer {output.kmer} --output-abund {output.abund} \
-            --no-unmangle
+            --no-unmangle --default-read-len=100
     """
 
 # NOTE: reads are always 'a' reads, but being mapped to a or b genomes.
