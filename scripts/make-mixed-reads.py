@@ -46,6 +46,7 @@ def main():
 
             # now, select an interval start from all possible interval starts
             # that include this point.
+            # (this is called "rejection sampling".)
             lo = max(0, pos - readlen + 1)
             hi = min(pos, len(seq) - readlen)
 
